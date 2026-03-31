@@ -1,0 +1,31 @@
+/* ===== VARIABLES ===== */
+
+:root {
+  --bg: white;
+  --text: black;
+  --primary: #3498db;
+}
+
+/* THÈME SOMBRE */
+body.dark {
+  --bg: #1e1e1e;
+  --text: white;
+  --primary: #9b59b6;
+}
+
+/* STYLE GLOBAL */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial;
+  text-align: center;
+  padding: 50px;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}

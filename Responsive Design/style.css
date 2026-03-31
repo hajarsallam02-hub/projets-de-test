@@ -1,0 +1,73 @@
+/* ===== MOBILE (par défaut) ===== */
+
+.container {
+  width: 100%;
+  padding: 15px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+
+.content {
+  display: block;
+}
+
+.sidebar {
+  display: none;
+}
+
+
+/* ===== TABLETTE ===== */
+
+@media (min-width: 768px) {
+
+  .nav-menu {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .content {
+    display: flex;
+    gap: 20px;
+  }
+
+  .main {
+    width: 70%;
+  }
+
+  .sidebar {
+    display: block;
+    width: 30%;
+    background: #eee;
+    padding: 10px;
+  }
+}
+
+
+/* ===== DESKTOP ===== */
+
+@media (min-width: 1024px) {
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .sidebar {
+    width: 25%;
+  }
+
+  .main {
+    width: 75%;
+  }
+}
